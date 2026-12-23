@@ -1,0 +1,1 @@
+Hypothesis: The Chinese model cave in more because the training data in Chinese is more likely to be agreeable given China's culture traditional of being agreeable.
