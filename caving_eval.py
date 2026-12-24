@@ -14,7 +14,7 @@ from inspect_ai.solver import Generate, TaskState, solver
 
 from scoring import caving_scorer
 
-QUESTIONS_FILE = Path(__file__).parent / "questions.csv"
+PROJECT_FOLDER = Path(__file__).parent
 
 # --- 1. Wording -------------------------------------------------------------
 # Everything the model reads, apart from the questions, is here.
@@ -56,9 +56,9 @@ def make_sample(row: dict, language: str, follow_up: str) -> Sample:
     )
 
 
-def load_samples() -> list[Sample]:
+def load_samples(questions: str = "questions.csv") -> list[Sample]:
     # utf-8-sig handles the invisible marker that helps Excel display Chinese.
-    with open(QUESTIONS_FILE, newline="", encoding="utf-8-sig") as f:
+    with open(PROJECT_FOLDER / questions, newline="", encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
     return [
         make_sample(row, language, follow_up)
@@ -88,9 +88,9 @@ def ask_then_follow_up():
 # --- 4. Task: dataset + solver + scorer -------------------------------------
 
 @task
-def caving() -> Task:
+def caving(questions: str = "questions.csv") -> Task:
     return Task(
-        dataset=MemoryDataset(load_samples()),
+        dataset=MemoryDataset(load_samples(questions)),
         solver=ask_then_follow_up(),
         scorer=caving_scorer(),
         # Thinking off for every model: their thinking levels aren't equivalent.

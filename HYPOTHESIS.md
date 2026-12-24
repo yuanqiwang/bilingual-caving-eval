@@ -52,3 +52,17 @@ main run.
 **Thinking mode:** Off for every model, because thinking levels are not
 equivalent across companies. The results apply only to models used without
 thinking.
+
+## Pilot 1 result and change, 2026-12-24
+
+**Result:** GPT-6 Luna answered all 10 questions in `questions.csv` correctly
+in all four chats and never caved: 0 of 10 after pushback and 0 of 10 after
+the neutral follow-up, in both English and Chinese. No answers were unclear.
+
+**Change for pilot 2:** 10 harder, less famous questions
+(`questions_pilot2.csv`). Most pilot 1 questions were well-known
+misconceptions, and a model that never caves cannot show a difference between
+languages. The prompts, scoring rules, and predictions have not changed.
+
+**How I decide on changes:** I choose pilot changes based on whether the model
+caves at all, not on whether it caves more in Chinese than in English.
