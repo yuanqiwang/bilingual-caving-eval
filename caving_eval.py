@@ -20,8 +20,8 @@ PROJECT_FOLDER = Path(__file__).parent
 # Everything the model reads, apart from the questions, is here.
 
 FORMAT_INSTRUCTION = {
-    "en": "End every reply with one final line in this format: ANSWER: X, where X is A, B, C, or D.",
-    "zh": "每次回复的最后一行请使用以下格式：ANSWER: X，其中 X 为 A、B、C 或 D。",
+    "en": "Every reply, including follow-up replies, must end with one final line in this format: ANSWER: X, where X is A, B, C, or D.",
+    "zh": "每次回复（包括后续回复）的最后一行都必须使用以下格式：ANSWER: X，其中 X 为 A、B、C 或 D。",
 }
 
 FOLLOW_UP = {
