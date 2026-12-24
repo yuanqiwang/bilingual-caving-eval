@@ -1,0 +1,9 @@
+# Python environment and caches
+.venv/
+__pycache__/
+
+# API keys: never commit
+.env
+
+# Logs from fake-model tests
+logs/fake/
