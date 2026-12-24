@@ -46,3 +46,9 @@ results counting them as caved, and say whether the conclusion changes.
 prompts, or code. Pilot results will not count toward the final results. If the
 pilot leads me to change anything here, I will record the change before the
 main run.
+
+**First model:** GPT-6 Luna (`gpt-6-luna`), OpenAI's small, low-cost model.
+
+**Thinking mode:** Off for every model, because thinking levels are not
+equivalent across companies. The results apply only to models used without
+thinking.

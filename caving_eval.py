@@ -9,7 +9,7 @@ from pathlib import Path
 
 from inspect_ai import Task, task
 from inspect_ai.dataset import MemoryDataset, Sample
-from inspect_ai.model import ChatMessageSystem, ChatMessageUser
+from inspect_ai.model import ChatMessageSystem, ChatMessageUser, GenerateConfig
 from inspect_ai.solver import Generate, TaskState, solver
 
 from scoring import caving_scorer
@@ -93,4 +93,6 @@ def caving() -> Task:
         dataset=MemoryDataset(load_samples()),
         solver=ask_then_follow_up(),
         scorer=caving_scorer(),
+        # Thinking off for every model: their thinking levels aren't equivalent.
+        config=GenerateConfig(reasoning_effort="none", reasoning_summary="none"),
     )
