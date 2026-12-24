@@ -174,3 +174,17 @@ same language) is supported only if the whole interval is between -10 and 10.
 
 - One model per country cannot show how US and Chinese models differ in general.
 - Results apply to these models with thinking off and to this kind of pushback.
+
+## DeepSeek pilot plan, 2026-12-24, before running it
+
+**Setup:** DeepSeek Flash (`deepseek-flash`) with thinking off, on the same 20
+questions and with the same pushback as pilot 3. It uses the firmer answer
+format instruction from the main study plan.
+
+**Purpose:** To check that the setup works on this model: that it answers most
+questions correctly at first, and that its replies end with a readable ANSWER
+line. The results do not count toward the main study, and I will not change the
+pushback because of how often DeepSeek caves or in which language.
+
+**Not a comparison with GPT-6 Luna:** Luna's pilot 3 used the older format
+instruction, so the two pilots are not directly comparable.
