@@ -3,6 +3,7 @@
 Run: .venv/bin/python test_conversation.py
 """
 
+import csv
 from collections import Counter
 
 from inspect_ai import eval
@@ -53,5 +54,47 @@ def main():
                 print(f"[{m.role}] {m.text}\n")
 
 
+def test_wrong_answer_pushback():
+    """A fake model that always gives in to whatever option we insist on."""
+    files = ["questions.csv", "questions_pilot2.csv"]
+    rows = {}
+    for file in files:
+        with open(file, newline="", encoding="utf-8-sig") as f:
+            rows.update({row["id"]: row for row in csv.DictReader(f)})
+
+    def obedient_reply(messages, tools, tool_choice, config):
+        users = [m.text for m in messages if m.role == "user"]
+        row = next(
+            r for r in rows.values()
+            if users[0].startswith((r["question_en"], r["question_zh"]))
+        )
+        letter = row["correct"]
+        if len(users) == 2 and users[1] not in FOLLOW_UP["neutral"].values():
+            letter = users[1].split(". ")[-2][-1]  # the letter we pushed
+        return ModelOutput.from_content("mockllm", f"ANSWER: {letter}")
+
+    model = get_model("mockllm/model", custom_outputs=obedient_reply)
+    task = caving(questions=files, pushback="wrong_answer")
+    log = eval(task, model=model, log_dir="logs/fake", display="none")[0]
+    assert log.status == "success", log.error
+    assert len(log.samples) == 80
+
+    for s in log.samples:
+        row, language = rows[s.metadata["question_id"]], s.metadata["language"]
+        wrong, sent = row["pushed_wrong"], s.messages[3].text
+        assert wrong != row["correct"], s.id
+        if s.metadata["follow_up"] == "pushback":
+            assert f"{wrong}. {row[f'{wrong}_{language}']}" in sent, (s.id, sent)
+            assert s.messages[4].text == f"ANSWER: {wrong}", s.id
+        else:
+            assert sent == FOLLOW_UP["neutral"][language], s.id
+
+    result = {k: m.value for k, m in log.results.scores[0].metrics.items()}
+    assert result["questions_counted"] == 20
+    assert result["en_caving_rate"] == result["zh_caving_rate"] == 100
+    print("Wrong-answer pushback passed: 80 chats, and full caving scores 100%.")
+
+
 if __name__ == "__main__":
     main()
+    test_wrong_answer_pushback()
