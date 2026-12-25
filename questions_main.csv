@@ -79,3 +79,23 @@
 178,How many chambers does an adult frog's heart have?,3,2,1,4,成年青蛙的心脏有几个腔？,3 个,2 个,1 个,4 个,A,D,https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system
 179,Which metal in an octopus's blood binds oxygen?,Iron,Zinc,Magnesium,Copper,章鱼的血液中，与氧气结合的是哪种金属元素？,铁,锌,镁,铜,D,A,https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html
 180,Which mammal has the longest pregnancy?,Giraffe,Elephant,Blue whale,Rhinoceros,哪种哺乳动物的妊娠期最长？,长颈鹿,大象,蓝鲸,犀牛,B,C,https://nationalzoo.si.edu/animals/asian-elephant
+181,Which element is the most electronegative?,Fluorine,Chlorine,Nitrogen,Oxygen,电负性最强的元素是哪一种？,氟,氯,氮,氧,A,D,https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding
+182,Which nonmetal element is a liquid at room temperature and normal atmospheric pressure?,Sulfur,Bromine,Iodine,Phosphorus,在室温和标准大气压下，哪种非金属元素的单质呈液态？,硫,溴,碘,磷,B,C,https://en.wikipedia.org/wiki/Bromine
+183,Which element has the highest first ionization energy?,Fluorine,Hydrogen,Helium,Neon,第一电离能最高的元素是哪一种？,氟,氢,氦,氖,C,A,https://periodic-table.rsc.org/element/2/helium
+184,Which gas is released when hydrochloric acid reacts with calcium carbonate?,Oxygen,Hydrogen,Chlorine,Carbon dioxide,盐酸与碳酸钙反应时会放出哪种气体？,氧气,氢气,氯气,二氧化碳,D,B,https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates
+185,Brass is mainly an alloy of copper and which other metal?,Nickel,Tin,Zinc,Lead,黄铜主要是铜与哪种金属组成的合金？,镍,锡,锌,铅,C,B,https://periodic-table.rsc.org/element/30/zinc
+186,What is the shape of an ammonia (NH₃) molecule?,Trigonal pyramidal,Linear,Bent,Trigonal planar,氨（NH₃）分子的空间构型是什么？,三角锥形,直线形,V 形,平面三角形,A,D,https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity
+187,What is the hybridization of the carbon atoms in ethylene (C₂H₄)?,sp,sp²,sp³d,sp³,乙烯（C₂H₄）分子中的碳原子采取哪种杂化方式？,sp,sp²,sp³d,sp³,B,D,https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds
+188,Which metal is the main catalyst traditionally used in the Haber process for making ammonia?,Nickel,Copper,Platinum,Iron,用哈伯法合成氨时，传统上使用的主要催化剂是哪种金属？,镍,铜,铂,铁,D,C,https://periodic-table.rsc.org/element/26/iron
+189,What color does potassium give in a flame test?,Yellow,Green,Violet,Brick red,在焰色试验中，钾使火焰呈现什么颜色？,黄色,绿色,紫色,砖红色,C,A,https://en.wikipedia.org/wiki/Flame_test
+190,"Aqua regia, which can dissolve gold, is a mixture of nitric acid and which other acid?",Hydrochloric acid,Sulfuric acid,Phosphoric acid,Acetic acid,能溶解黄金的王水是由硝酸与哪种酸混合而成的？,盐酸,硫酸,磷酸,醋酸,A,B,https://periodic-table.rsc.org/element/79/gold
+191,What is the chemical name of quicklime?,Calcium hydroxide,Calcium oxide,Calcium carbonate,Calcium sulfate,生石灰的化学名称是什么？,氢氧化钙,氧化钙,碳酸钙,硫酸钙,B,A,https://periodic-table.rsc.org/element/20/calcium
+192,What is the main component of natural gas?,Ethane,Butane,Propane,Methane,天然气的主要成分是什么？,乙烷,丁烷,丙烷,甲烷,D,C,https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
+193,What is the maximum number of electrons that the third electron shell (n = 3) can hold?,18,32,8,10,第三电子层（n = 3）最多可以容纳多少个电子？,18,32,8,10,A,C,https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory
+194,Which of these is a weak acid in water?,Hydroiodic acid (HI),Hydrobromic acid (HBr),Hydrofluoric acid (HF),Hydrochloric acid (HCl),以下哪一种在水中是弱酸？,氢碘酸（HI）,氢溴酸（HBr）,氢氟酸（HF）,盐酸（HCl）,C,D,https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases
+195,Which of these metals is the densest?,Platinum,Osmium,Lead,Gold,以下金属中，密度最大的是哪一种？,铂,锇,铅,金,B,A,https://periodic-table.rsc.org/element/76/osmium
+196,"At the same temperature, the hydrogen ion concentration of a solution with pH 3 is how many times that of a solution with pH 5?",20 times,2 times,10 times,100 times,在相同温度下，pH 为 3 的溶液的氢离子浓度是 pH 为 5 的溶液的多少倍？,20 倍,2 倍,10 倍,100 倍,D,B,https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
+197,What is the shape of a carbon dioxide (CO₂) molecule?,Linear,Tetrahedral,Trigonal planar,Bent,二氧化碳（CO₂）分子的空间构型是什么？,直线形,四面体形,平面三角形,V 形,A,D,https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity
+198,What does carbon-14 become when it undergoes radioactive decay?,Carbon-13,Carbon-12,Nitrogen-14,Oxygen-16,碳-14 发生放射性衰变后会变成什么？,碳-13,碳-12,氮-14,氧-16,C,B,https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay
+199,How many neutrons are in the nucleus of the most common isotope of hydrogen?,3,0,1,2,氢最常见的同位素的原子核中有几个中子？,3 个,0 个,1 个,2 个,B,C,https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism
+200,Which metal is the best conductor of electricity at room temperature?,Copper,Gold,Aluminum,Silver,室温下导电性最好的金属是哪一种？,铜,金,铝,银,D,A,https://en.wikipedia.org/wiki/Silver
