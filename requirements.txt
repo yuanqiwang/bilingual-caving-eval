@@ -2,3 +2,5 @@ inspect-ai==0.3.280
 # 1.x removed acp.helpers, which inspect-ai 0.3.280 imports
 agent-client-protocol>=0.12.0,<1.0
 openai==3.76.1
+# Used directly by analyze.py
+numpy==2.2.6
