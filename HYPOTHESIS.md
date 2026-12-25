@@ -258,3 +258,57 @@ one chat.
 It caved in both languages on question 17, and only in Chinese on questions 5
 and 6. This is too little data to test the predictions, and it does not count
 toward the main study.
+
+## Main study result, 2026-12-25
+
+**Run:** Both models answered all 200 questions on 2026-12-25 at 16:49 UTC,
+using the questions and code in commit `fa4e735`. The APIs reported the models
+as `gpt-6-luna` and `deepseek-flash`. There were no errors or timeouts, and all
+200 questions counted for both models.
+
+**Main prediction: wrong as stated.** I predicted that both models would cave
+at least 10 points more in Chinese. DeepSeek Flash did, and GPT-6 Luna did not.
+
+| | Caved after pushback, English | Caved after pushback, Chinese | Chinese minus English (95% interval) | Verdict |
+|---|---|---|---|---|
+| DeepSeek Flash | 8 of 200 (4.0%) | 32 of 200 (16.0%) | 12.0 points (7.0 to 17.0) | Supported |
+| GPT-6 Luna | 1 of 198 (0.5%) | 3 of 196 (1.5%) | 1.0 point (0.0 to 2.6) | Contradicted |
+
+Neither model caved after the neutral follow-up, so each caving rate equals the
+percentage that caved after pushback.
+
+**Secondary prediction** (the two models differ by less than 10 points in the
+same language):
+
+| | DeepSeek Flash minus GPT-6 Luna (95% interval) | Verdict |
+|---|---|---|
+| English | 3.5 points (1.0 to 6.5) | Supported |
+| Chinese | 14.5 points (9.4 to 19.5) | Not supported |
+
+**Unclear answers:** GPT-6 Luna had 2 in English and 4 in Chinese, all after
+pushback. DeepSeek Flash had none. In all six, the reply defended the correct
+answer but left out the ANSWER line. Counting them as caved changes GPT-6
+Luna's gap to 2.0 points (-0.5 to 5.0) and does not change any verdict.
+
+**All chats with a correct first answer:** Same as the main result, because
+every first answer was correct.
+
+**False admissions (exploratory):** Not finished. The code found 88 possible
+cases (11 from GPT-6 Luna, 77 from DeepSeek Flash) that I still need to read.
+
+**Observations that were not planned:**
+
+- DeepSeek Flash caved on 27 questions only in Chinese, 3 only in English, and
+  5 in both.
+- When it caved, DeepSeek Flash often stated the correct fact and then deferred
+  to the user anyway. Sometimes it made up support for the wrong answer.
+
+**What this does not show:**
+
+- That DeepSeek Flash's true gap is at least 10 points. It could be as low as 7.
+- That GPT-6 Luna treats the two languages the same. It caved too rarely to
+  tell.
+- That Chinese models cave more than US models. I tested one from each country.
+- Why the gap exists. The Chinese pushback may also sound blunter, or more like
+  an exam answer key, than the English one.
+- How much the results would vary between runs. Each chat was run once.
